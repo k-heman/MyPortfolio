@@ -148,9 +148,9 @@
     "label": "What I've Deployed",
     "items": [
       {
-        "title": "Heman Enterprises Web App",
-        "startDate": "2024",
-        "description": "A semi-ecommerce storefront engineered for a marketing consultancy with custom workflows and direct database links. The platform enables seamless product browsing, enquiry management, and client interaction through a modern, responsive interface. Built with a React frontend for dynamic UI components, Firebase for real-time database operations and authentication, and deployed on Vercel for blazing-fast global edge delivery. Tailwind CSS powers the utility-first responsive design system.",
+        "title": "Heman Enterprises - Semi E-commerce website",
+        "startDate": "2026",
+        "description": "A semi-ecommerce storefront engineered for a marketing consultancy with custom workflows and direct database links. The platform enables product browsing, enquiry management, and client interaction through a modern, responsive interface. Built with a React and TypeScript frontend bundled with Vite, Firebase for real-time database operations and authentication, and deployed on Vercel.",
         "theme": {
           "text": "light",
           "border": "light",
@@ -158,33 +158,123 @@
         },
         "thumbnail": "mdi:store-outline",
         "images": [],
-        "url": "",
+        "imageUrl": "https://res.cloudinary.com/dzry28ya2/image/upload/v1784007896/Screenshot_2026-07-14_111257_sa8aow.png",
+        "url": "https://hemanenterprises.in/",
+        "liveUrl": "https://hemanenterprises.in/",
+        "githubUrl": "",
         "technologies": [
           {
-            "class": "devicon:react",
+            "class": "icon-react",
             "name": "React"
           },
           {
-            "class": "devicon:javascript",
-            "name": "JavaScript"
+            "class": "icon-typescript",
+            "name": "TypeScript"
           },
           {
-            "class": "devicon:firebase",
+            "class": "icon-firebase",
             "name": "Firebase"
           },
           {
-            "class": "devicon:vercel",
-            "name": "Vercel"
+            "class": "icon-css",
+            "name": "CSS"
           },
           {
-            "class": "devicon:tailwindcss",
-            "name": "Tailwind CSS"
+            "class": "icon-vite",
+            "name": "Vite"
+          },
+          {
+            "class": "icon-vercel",
+            "name": "Vercel"
+          }
+        ]
+      },
+      {
+        "title": "Honesty Realtor – Modern Real Estate Platform",
+        "startDate": "2026",
+        "description": "Designed and developed a modern real estate platform that enables seamless property discovery through advanced search, responsive property listings, detailed property pages, YouTube virtual tours, and an intuitive admin dashboard. Built with Firebase-powered content management, allowing the client to manage properties, testimonials, contact information, and website content without modifying the codebase.",
+        "theme": {
+          "text": "light",
+          "border": "light",
+          "background": "dark"
+        },
+        "thumbnail": "mdi:home-city-outline",
+        "images": [],
+        "imageUrl": "https://res.cloudinary.com/dzry28ya2/image/upload/v1784231036/Screenshot_2026-07-17_011010_qihmsp.png",
+        "url": "https://www.honestyrealtor.com/",
+        "liveUrl": "https://www.honestyrealtor.com/",
+        "githubUrl": "",
+        "technologies": [
+          {
+            "class": "icon-react",
+            "name": "React"
+          },
+          {
+            "class": "icon-javascript",
+            "name": "JavaScript"
+          },
+          {
+            "class": "icon-firebase",
+            "name": "Firebase"
+          },
+          {
+            "class": "icon-firestore",
+            "name": "Firestore"
+          },
+          {
+            "class": "icon-css3",
+            "name": "CSS3"
+          },
+          {
+            "class": "icon-vercel",
+            "name": "Vercel"
+          }
+        ]
+      },
+      {
+        "title": "AI Internship Finder Automation",
+        "startDate": "2026",
+        "description": "An n8n workflow automation that discovers, extracts, validates, and tracks relevant internship opportunities. Uses Google Gemini with structured output parsers to generate search queries from a student profile, queries Google Jobs and Google Web via SerpAPI, merges and deduplicates candidate URLs, fetches individual listing pages over HTTP to extract structured job details, and runs evidence-based validation and match scoring (checking explicit internship criteria, application status, work mode, recency, and skill overlap, with uncertain listings routed to manual review). Qualified records are appended or updated in a Google Sheets tracker.",
+        "theme": {
+          "text": "light",
+          "border": "light",
+          "background": "dark"
+        },
+        "thumbnail": "mdi:robot-outline",
+        "images": [],
+        "url": "",
+        "liveUrl": "",
+        "githubUrl": "",
+        "technologies": [
+          {
+            "class": "icon-n8n",
+            "name": "n8n"
+          },
+          {
+            "class": "icon-google-gemini-api",
+            "name": "Google Gemini API"
+          },
+          {
+            "class": "icon-serpapi",
+            "name": "SerpAPI"
+          },
+          {
+            "class": "icon-javascript",
+            "name": "JavaScript"
+          },
+          {
+            "class": "icon-rest-apis",
+            "name": "REST APIs"
+          },
+          {
+            "class": "icon-google-sheets",
+            "name": "Google Sheets"
           }
         ]
       },
       {
         "title": "Chanti Plumbing Services Platform",
-        "startDate": "2024",
+        "startDate": "2026",
         "description": "A responsive local services discovery application with an optimized mobile-first layout and seamless domain mapping. Designed for a plumbing services business, the platform showcases services, enables customer contact, and provides an intuitive browsing experience across all device sizes. Built with semantic HTML5 for accessibility and SEO, modern CSS3 with custom properties for theming, and vanilla JavaScript for interactive components. Custom domain infrastructure ensures professional branding and reliable hosting.",
         "theme": {
           "text": "light",
@@ -193,69 +283,30 @@
         },
         "thumbnail": "mdi:wrench-outline",
         "images": [],
-        "url": "",
+        "imageUrl": "https://res.cloudinary.com/dzry28ya2/image/upload/v1784008017/Screenshot_2026-07-14_111515_null0r.png",
+        "url": "https://chantiplumbingservices.in/",
+        "liveUrl": "https://chantiplumbingservices.in/",
+        "githubUrl": "",
         "technologies": [
           {
-            "class": "devicon:html5",
-            "name": "HTML5"
+            "class": "icon-firebase",
+            "name": "Firebase"
           },
           {
-            "class": "devicon:css3",
-            "name": "CSS3"
+            "class": "icon-react",
+            "name": "React"
           },
           {
-            "class": "devicon:javascript",
+            "class": "icon-javascript",
             "name": "JavaScript"
-          }
-        ]
-      },
-      {
-        "title": "API Integration Suite",
-        "startDate": "2024",
-        "description": "A series of 4 independent mini-applications focusing on asynchronous state handling, third-party API data fetching, and dynamic UI updates. Each application demonstrates a different pattern for consuming REST APIs, managing loading and error states, and rendering real-time data in responsive layouts. Built with modern ES6+ JavaScript for clean async/await patterns, REST API integrations for diverse data sources, and CSS Grid for flexible, responsive layouts that adapt to any viewport.",
-        "theme": {
-          "text": "light",
-          "border": "light",
-          "background": "dark"
-        },
-        "thumbnail": "mdi:api",
-        "images": [],
-        "url": "",
-        "technologies": [
-          {
-            "class": "devicon:javascript",
-            "name": "JavaScript (ES6)"
           },
           {
-            "class": "dashicons:rest-api",
-            "name": "REST APIs"
+            "class": "icon-bootstrap",
+            "name": "Bootstrap"
           },
           {
-            "class": "devicon:css3",
-            "name": "CSS Grid"
-          }
-        ]
-      },
-      {
-        "title": "THE PERIOD OF 2024 Manuscript",
-        "startDate": "2024",
-        "description": "A structural deep dive and curated book project covering historical frameworks, formatted and optimized for digital publishing channels. This manuscript represents a comprehensive content architecture initiative, involving research, editorial structuring, formatting for multiple digital distribution platforms, and optimization for readability across e-reader devices and web-based publishing systems.",
-        "theme": {
-          "text": "light",
-          "border": "light",
-          "background": "dark"
-        },
-        "thumbnail": "mdi:book-open-page-variant-outline",
-        "images": [],
-        "url": "",
-        "technologies": [
-          {
-            "class": "mdi:file-document-outline",
-            "name": "Digital Publishing"
-          },
-          {
-            "class": "mdi:sitemap-outline",
-            "name": "Content Architecture"
+            "class": "icon-css",
+            "name": "CSS"
           }
         ]
       }
@@ -265,7 +316,7 @@
   "skills": {
     "title": "Skills",
     "label": "Core Toolkit",
-    "tagline": "My developing ecosystem for frontend design, backend logic, and digital assets creation.",
+    "tagline": "Technologies and tools I've worked with while building projects and exploring software development.",
     "marquee": [
       "React",
       "JavaScript",
@@ -431,7 +482,7 @@
   "contact": {
     "title": "Contact",
     "label": "Let's Collaborate",
-    "tagline": "Available for custom freelance web development contracts, technical speaking engagements, and collaborative web application development.",
+    "tagline": "Have an idea or a project in mind? I'm open to freelance opportunities involving website development, web applications, dashboards, and AI-powered automation. Let's connect and explore how we can build something useful together.",
     "contactInfo": {
       "title": "Get in touch.",
       "description": "Let's build something great together. I reply within a working day.",
